@@ -1,0 +1,16 @@
+{
+  "name": "skills-template",
+  "owner": {
+    "name": "your-org"
+  },
+  "plugins": [
+    {
+      "name": "skills-template",
+      "description": "Template for creating reusable agent skills repositories",
+      "source": {
+        "source": "github",
+        "repo": "your-org/your-skills-repo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+.worktrees/
+worktrees/
+tests/tmp/
+Thumbs.db
+.DS_Store
+.idea
+.spec-workflow

@@ -1,0 +1,9 @@
+{
+  "name": "skills-template",
+  "description": "Template for creating reusable agent skills repositories",
+  "version": "0.1.0",
+  "author": {
+    "name": "your-name"
+  },
+  "license": "UNLICENSED"
+}
